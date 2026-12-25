@@ -11,6 +11,8 @@
 /* GLOBAL STYLES */
 html {
     font-size: 16px;
+    scroll-padding-top: 6.5rem;
+    scroll-behavior: smooth;
 }
 
 li {
@@ -35,7 +37,7 @@ h1, h2, h3 {
 }
 
 main {
-    margin-top: 6.5rem;
+    margin-top: 6.6876rem;
 }
 
 
@@ -51,6 +53,8 @@ main {
     width: 100%;
     background-color: #101010;
     font-family: "Montserrat", sans-serif;
+    border-bottom: 1px solid #ff8400;
+    z-index: 10;
 }
 
 .mobile-nav {
@@ -331,21 +335,205 @@ nav a[aria-current="page"] {
     transform: scale(1.2);
 }
 
+
+/* SHORT FORM FAVORITES SECTION */
+.short-favs {
+    padding: 3rem 5%;
+}
+
+.short-favs-text {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.short-favs-text h2 {
+    font-size: 2rem;
+}
+
+.people-picks {
+    color: #ff8400;
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.short-desc {
+    color: #aaa;
+    margin: 1rem 0 1.5rem;
+}
+
+.clips-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin: 0 auto;
+    width: 50%;
+    gap: 1.5rem;
+}
+
+.clip {
+    background-color: #222;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    padding: 0.5rem;
+    transition: transform 0.2s ease,
+                background-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.clip:hover {
+    background-color: #ff8400;
+    box-shadow: 0 24px 32px #492600;
+    transform: scale(1.01);
+}
+
+.clip img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.clip-text {
+    padding: 0 1rem;
+}
+
+.clip p {
+    color: #ff8400;
+    font-size: 1rem;
+    padding-top: 1.5rem;
+    transition: color 0.2s ease;
+}
+
+.clip:hover p {
+    color: black;
+}
+
+.clip h4 {
+    font-size: 1.5rem;
+    padding: 1rem;
+}
+
+.explore-more-vids {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    border: 2px solid transparent;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.explore-more-vids a {
+    background-color: #ff8400;
+    color: black;
+    padding: 1rem 2rem;
+    width: fit-content;
+    white-space: nowrap;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.explore-more-vids a:hover {
+    background-color: #101010;
+    color: #F5F5F5;
+    border: 2px solid #F5F5F5;
+}
+
 /* FOOTER SECTION */
 footer {
     display: flex;
-    justify-content: space-around;
-    margin: 2.5rem 0;
-    padding: 2.5rem;
-    font-size: 1.25rem;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3rem 5% 1.5rem;
+    font-family: "Montserrat", sans-serif;
 }
 
-footer {
-    .foot span {
-        font-weight: bold;
-        font-style: italic;
-    }
+.nav-footer-logo {
+    font-size: 3rem;
+    padding: 0 35rem;
+    color: #ff8400;
 }
+
+.nav-footer-logo .tm {
+    font-size: 1.5rem;
+    padding: 2px;
+    vertical-align: top;
+    color: #f5f5f5;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 0 35rem;
+    gap: 2rem;
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.foot a {
+    font-weight: bold;
+    font-style: italic;
+}
+
+.foot a:hover {
+    color: #ff8400;
+}
+
+.foot-top {
+    display: flex;
+    color: #AAAAAA;
+    border-top: 1px solid #333;
+    padding-top: 2.5rem;
+}
+
+.foot-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.foot-bottom p {
+    color: #ff8400;
+    padding: 1rem;
+}
+
+.footer-nav h6 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.footer-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.footer-discover li,
+.footer-explore li {
+    padding-right: 2rem;
+}
+
+.footer-nav a:hover {
+    color: #ff8400;
+}
+
+.footer-nav a:active {
+    color: #a45500;
+}
+
 
 /* TYPICAL COMPUTER FOOTER */
 @media only screen and (max-width: 1650px) {
