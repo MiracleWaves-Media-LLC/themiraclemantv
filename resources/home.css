@@ -257,6 +257,21 @@ nav a[aria-current="page"] {
     border-color: #101010;
 }
 
+/* MOBILE HERO */
+@media only screen and (max-width: 768px) {
+    .box-hero-container {
+        margin: 2rem auto;
+        padding: 1.5rem;
+        min-width: 0;
+        max-width: 90%;
+        width: 100%;
+    }
+
+    .hero-buttons-container {
+        flex-wrap: wrap;
+    }
+}
+
 
 /* LINKS SECTION */
 #links {
@@ -458,7 +473,8 @@ footer {
 
 .nav-footer-logo {
     font-size: 3rem;
-    padding: 0 35rem;
+    padding: 0;
+    text-align: center;
     color: #ff8400;
 }
 
